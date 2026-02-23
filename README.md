@@ -45,7 +45,7 @@ tribute-donations-bot/
 ├── docker-compose.yml
 ├── Dockerfile
 ├── requirements.txt
-└── .env.example
+└── .env
 ```
 
 ## Быстрый старт
@@ -74,10 +74,9 @@ tribute-donations-bot/
 ```bash
 git clone https://github.com/JustYay/tribute-oxapay-crypto-donatons.git
 cd tribute-donations-bot
-cp .env.example .env
 ```
 
-Заполни `.env`:
+Создай `.env` файл:
 
 ```env
 BOT_TOKEN=your_bot_token
